@@ -1,0 +1,46 @@
+# ==========================================
+# ESTATISTICA E PROBABILIDADE
+# Python 3.15.3
+# ==========================================
+
+# Computacao numerica
+numpy
+scipy
+sympy
+
+# Manipulacao de dados
+pandas
+polars
+openpyxl
+
+# Estatistica e modelagem
+statsmodels
+scikit-learn
+
+# Visualizacao
+matplotlib
+seaborn
+plotly
+
+# Jupyter
+jupyterlab
+notebook
+ipykernel
+ipython
+ipywidgets
+
+# Utilitarios
+tqdm
+
+# Testes estatisticos adicionais
+pingouin
+
+# Estatistica bayesiana
+pymc
+arviz
+
+# Econometria financeira
+arch
+
+# Aceleracao de simulacoes
+numba
